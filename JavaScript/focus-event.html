@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Focus and blur</h1>
+
+    <input type="text" id="username">
+
+    <p id="message">Please enter your name</p>
+
+    <script>
+        const username = document.querySelector('#username');
+        const message = document.querySelector('#message');
+
+        username.addEventListener("focus", function(){
+            username.style.backgroundColor = 'red';
+            username.style.color = 'white';
+            message.textContent = "You are typing ....";
+        })
+
+        username.addEventListener("blur", function(){
+            username.style.backgroundColor = 'white';
+            username.style.color = 'black';
+            message.textContent = "You left the input field";
+        })
+
+
+    </script>
+</body>
+</html>

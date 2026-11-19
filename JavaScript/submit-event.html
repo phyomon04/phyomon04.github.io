@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="" id="form">
+        <label for="">UserName</label>
+        <input type="text" name="" id="username">
+        <br><br>
+        <label for="">Email</label>
+        <input type="text" id="email">
+        <br><br>
+        <button type="submit">Register</button>
+
+        <h2 id="result"></h2>
+
+        <script>
+            const form = document.querySelector('#form');
+            const username = document.querySelector('#username');
+            const email = document.querySelector('#email');
+            const result = document.querySelector('#result');
+
+            form.addEventListener("submit", function(event){
+                event.preventDefault();
+                console.log(event);
+                
+                const nameValue = username.value;
+                const emailValue = email.value;
+
+                result.textContent = `Welcome ${nameValue}. Your email is ${emailValue}`;
+            })
+        </script>
+    </form>
+</body>
+</html>

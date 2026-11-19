@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Choose Your Country</h1>
+    <select name="" id="country">
+        <option value="">Select Country</option>
+        <option value="Myanmar">Myanmar</option>    
+        <option value="Thailand">Thailand</option>
+        <option value="Singapore">Singapore</option>
+        <option value="Indonesia">Indonesia</option>
+        <option value="Japan">Japan</option>
+    </select>
+    
+    <input type="text" name="" id="username">
+    <h2 id="result"></h2>
+
+    <script>
+        const country = document.querySelector('#country');
+        const username = document.querySelector('#username');
+        const result = document.querySelector('#result');
+
+        country.addEventListener("change", function(){
+            const value = country.value;
+            result.textContent = value;
+        })
+
+        username.addEventListener("change", function(){
+            const value = username.value;
+            result.textContent = value;
+        })
+    </script>
+</body>
+</html>

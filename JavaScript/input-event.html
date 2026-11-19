@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Live Input Event</h1>  
+
+    <input type="text" name="" id="username">
+
+    <h2 id="result"></h2>
+    <p id="char-count">Characters : 0</p>
+
+    <script>
+        const username = document.querySelector('#username');
+        const result = document.querySelector('#result');
+        const charCount = document.querySelector('#char-count');
+
+        username.addEventListener("input", function(){
+            const value = username.value;
+            console.log(value);
+            result.textContent = value;
+
+            charCount.textContent = "Characters : " + value.length;
+            
+        })
+
+    </script>
+</body>
+</html>
